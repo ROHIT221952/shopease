@@ -1,0 +1,27 @@
+/* ShopEase Font Families */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap");
+
+/* Heading Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+/* Body Typography */
+body {
+  font-family: var(--font-body);
+}
+
+/* Monospace Typography */
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono);
+}

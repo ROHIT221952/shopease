@@ -1,0 +1,131 @@
+/* Categories Section - Responsive Category Cards */
+
+.categories-section {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 60px;
+}
+
+.categories-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.categories-heading h2 {
+  margin: 0;
+  color: #1a1c1b;
+  font-family: "Instrument Serif", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.categories-heading p {
+  margin: 6px 0 0;
+  color: #4c4547;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.categories-view-all {
+  align-self: flex-end;
+  color: #904d00;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #cfc4c6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1a1c1b;
+  text-decoration: none;
+}
+
+.category-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.category-card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+}
+
+.category-card-content h3 {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  margin-bottom: 6px;
+}
+
+.category-card-content p {
+  margin: 4px 0 0;
+  color: #4c4547;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.category-card-content .material-symbols-outlined {
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .categories-section {
+    padding: 0 24px;
+  }
+
+  .categories-heading {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .categories-section {
+    padding: 0 40px;
+  }
+
+  .categories-heading h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

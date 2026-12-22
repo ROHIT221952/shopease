@@ -1,0 +1,666 @@
+/* ShopEase Product Listing Page */
+
+/* Main Page */
+.products-page {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 32px 40px 48px;
+  color: var(--color-text-primary);
+}
+
+/* Breadcrumb */
+.products-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.products-breadcrumb a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.products-breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.products-breadcrumb span:last-child {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Page Heading */
+.products-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.products-page-header h1 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.25px;
+}
+
+.products-page-header p {
+  margin: 8px 0 0;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.products-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.products-header-controls label {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.products-header-controls select {
+  min-width: 160px;
+  padding: 10px 32px 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Category Pills */
+.products-category-pills {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.products-category-pills button {
+  padding: 9px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.products-category-pills button:hover {
+  border-color: var(--color-primary);
+}
+
+.products-category-pills button.active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* Products Layout */
+.products-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 28px;
+}
+
+/* Sidebar */
+.products-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-self: start;
+}
+
+.products-filter-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.products-filter-group h3 {
+  margin: 0 0 12px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: var(--color-text-primary);
+}
+
+.products-filter-group button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-family: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+
+.products-filter-group button:hover,
+.products-filter-group button.active {
+  color: var(--color-accent);
+}
+
+.products-filter-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.products-filter-group input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.clear-filters-button {
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.clear-filters-button:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-background);
+}
+
+/* Product Grid */
+.products-results {
+  min-width: 0;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  transition: border-color 200ms ease;
+}
+
+.product-card:hover {
+  border-color: var(--color-text-secondary);
+}
+
+.product-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--color-background);
+}
+
+.product-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.product-card:hover .product-card-image img {
+  transform: scale(1.04);
+}
+
+/* Discount Badge */
+.product-discount {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 9px;
+  border-radius: 3px;
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Wishlist */
+.product-wishlist {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: var(--color-primary);
+  font-size: 23px;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.product-wishlist:hover {
+  border-color: var(--color-primary);
+  background-color: #ffffff;
+}
+
+/* Product Details */
+.product-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 16px 12px;
+}
+
+.product-category {
+  color: var(--color-text-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.product-card-details h2 {
+  margin: 0;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: var(--color-text-primary);
+}
+
+.product-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 17px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.product-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.product-price {
+  color: var(--color-text-primary);
+  font-family: "Source Code Pro", monospace;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.product-rating {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Add to Bag */
+.product-card-footer {
+  padding: 4px 16px 16px;
+}
+
+.add-to-bag-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.add-to-bag-button:hover {
+  background-color: #231f20;
+}
+
+/* Loading and Error */
+.products-loading,
+.products-error {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.products-error {
+  color: #ba1a1a;
+}
+
+/* Empty State */
+.products-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 60px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  text-align: center;
+}
+
+.products-empty-state h2 {
+  margin: 0;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.products-empty-state p {
+  max-width: 420px;
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.products-empty-state button {
+  margin-top: 8px;
+  padding: 11px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .products-page {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .products-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .products-page {
+    padding: 24px 16px 36px;
+  }
+
+  .products-breadcrumb {
+    margin-bottom: 20px;
+  }
+
+  .products-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    padding-bottom: 20px;
+  }
+
+  .products-page-header h1 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+
+  .products-header-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .products-header-controls select {
+    flex: 1;
+    max-width: 220px;
+  }
+
+  .products-category-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 16px 0;
+  }
+
+  .products-category-pills button {
+    flex-shrink: 0;
+  }
+
+  .products-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 20px;
+  }
+
+  .products-sidebar {
+    gap: 16px;
+  }
+
+  .products-filter-group {
+    padding-bottom: 16px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product-card-details {
+    padding: 12px 10px 10px;
+  }
+
+  .product-description {
+    font-size: 11px;
+    line-height: 15px;
+  }
+
+  .product-price {
+    font-size: 12px;
+  }
+
+  .product-rating {
+    font-size: 10px;
+  }
+
+  .product-card-footer {
+    padding: 4px 10px 10px;
+  }
+
+  .add-to-bag-button {
+    padding: 9px 8px;
+    font-size: 11px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Sidebar Filter Controls */
+
+/* Filter Labels */
+.products-filter-group label {
+  display: block;
+  width: 100%;
+  margin-bottom: -6px;
+  color: var(--color-text-secondary);
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+/* Input and Select Controls */
+.products-filter-group input,
+.products-filter-group select {
+  width: 100%;
+  min-height: 40px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  outline: none;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 13px;
+  line-height: 18px;
+  transition: border-color 150ms ease;
+}
+
+.products-filter-group input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.products-filter-group input:focus,
+.products-filter-group select:focus {
+  border-color: var(--color-primary);
+}
+
+/* Number Input */
+.products-filter-group input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.products-filter-group input[type="number"]::-webkit-inner-spin-button,
+.products-filter-group input[type="number"]::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+/* Select Dropdown */
+.products-filter-group select {
+  cursor: pointer;
+}
+
+/* Category Buttons */
+.products-filter-group button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 22px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 13px;
+  line-height: 20px;
+  transition: color 150ms ease;
+}
+
+.products-filter-group button:hover,
+.products-filter-group button.active {
+  color: var(--color-accent);
+}
+
+/* Clear Filters */
+.clear-filters-button {
+  width: 100%;
+  min-height: 40px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Sidebar Responsive */
+@media (max-width: 640px) {
+  .products-filter-group {
+    gap: 10px;
+  }
+
+  .products-filter-group h3 {
+    margin-bottom: 6px;
+  }
+
+  .products-filter-group input,
+  .products-filter-group select {
+    min-height: 42px;
+  }
+
+  .clear-filters-button {
+    min-height: 42px;
+  }
+}
+
+.product-details-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card-details h2 .product-details-link:hover {
+  color: var(--color-accent);
+}
+
+.product-wishlist.is-wishlisted {
+  color: #dc2626;
+}
+
+.product-wishlist.is-wishlisted:hover {
+  color: #b91c1c;
+}

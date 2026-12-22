@@ -1,0 +1,35 @@
+
+/* ShopEase Responsive Design */
+
+/* Desktop Devices */
+@media (min-width: 1024px) {
+  :root {
+    --page-padding-desktop: 40px;
+  }
+}
+
+/* Tablet Devices */
+@media (min-width: 768px) and (max-width: 1023px) {
+  :root {
+    --page-padding-desktop: 24px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+  :root {
+    --page-padding-desktop: var(--page-padding-mobile);
+  }
+
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+  :root {
+    --spacing-lg: 1rem;
+    --spacing-xl: 1.5rem;
+  }
+}

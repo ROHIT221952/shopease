@@ -1,0 +1,111 @@
+
+/* Announcement Bar - ShopEase Responsive Design */
+
+.announcement-bar {
+  width: 100%;
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  border-bottom: 1px solid #231F20;
+}
+
+.announcement-bar__container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 8px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.announcement-bar__offer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.announcement-bar__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  background-color: var(--color-accent);
+  color: #2A2A2A;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.announcement-bar__message {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.announcement-bar__coupon {
+  margin-left: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.announcement-bar__desktop-message {
+  display: none;
+}
+
+.announcement-bar__mobile-message {
+  display: inline;
+}
+
+.announcement-bar__links {
+  display: none;
+}
+
+/* Desktop and Tablet */
+@media (min-width: 768px) {
+  .announcement-bar__container {
+    padding: 10px 24px;
+    justify-content: space-between;
+  }
+
+  .announcement-bar__offer {
+    gap: 10px;
+  }
+
+  .announcement-bar__desktop-message {
+    display: inline;
+  }
+
+  .announcement-bar__mobile-message {
+    display: none;
+  }
+
+  .announcement-bar__links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .announcement-bar__links a {
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 600;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1024px) {
+  .announcement-bar__container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}

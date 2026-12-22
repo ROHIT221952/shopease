@@ -1,0 +1,97 @@
+/* Promotional Banner - Desktop Design */
+
+.promo-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1280px;
+  min-height: 320px;
+  margin: 0 auto 64px;
+  padding: 48px 40px;
+  overflow: hidden;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(10, 7, 8, 0.88), rgba(10, 7, 8, 0.45)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72") center /
+      cover no-repeat;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Banner Content */
+
+.promo-banner__content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+.promo-banner__eyebrow {
+  margin: 0 0 16px;
+  color: #fbbf24;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  line-height: 16px;
+}
+
+.promo-banner__title {
+  margin: 0 0 28px;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 50px;
+}
+
+/* Banner Button */
+
+.promo-banner__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 150ms ease,
+    color 150ms ease;
+}
+
+.promo-banner__button:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+/* Tablet Layout */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .promo-banner {
+    margin-right: 24px;
+    margin-left: 24px;
+    width: auto;
+  }
+
+  .promo-banner__title {
+    font-size: 36px;
+    line-height: 42px;
+  }
+}
+
+/* Mobile Layout - Hidden as per Mobile Reference */
+
+@media (max-width: 767px) {
+  .promo-banner {
+    display: none;
+  }
+}
