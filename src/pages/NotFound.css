@@ -1,0 +1,125 @@
+.not-found-page {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 40px;
+  background: var(--color-surface, #faf9f7);
+}
+
+.not-found-content {
+  max-width: 550px;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.not-found-label {
+  font-family: var(--font-mono, monospace);
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--color-accent, #d97706);
+}
+
+.not-found-content h1 {
+  font-size: clamp(100px, 18vw, 180px);
+  font-weight: 400;
+  line-height: 1;
+  margin: 25px 0;
+  font-family: var(--font-serif, serif);
+  color: var(--color-primary, #0a0708);
+}
+
+.not-found-content h1 span {
+  color: var(--color-accent, #d97706);
+}
+
+.not-found-content h2 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: var(--color-primary, #0a0708);
+}
+
+.not-found-content p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #777;
+  max-width: 430px;
+  margin: 0 auto 32px;
+}
+
+.not-found-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.not-found-home-btn {
+  padding: 15px 28px;
+  background: var(--color-primary, #0a0708);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.not-found-home-btn:hover {
+  background: var(--color-accent, #d97706);
+}
+
+.not-found-shop-btn {
+  color: var(--color-primary, #0a0708);
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.not-found-shop-btn span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.not-found-shop-btn:hover span {
+  transform: translateX(5px);
+}
+
+.not-found-decoration {
+  position: absolute;
+  right: -50px;
+  bottom: -100px;
+  font-size: 350px;
+  font-family: serif;
+  font-weight: bold;
+  color: rgba(217, 119, 0, 0.04);
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .not-found-page {
+    padding: 60px 20px;
+    min-height: 60vh;
+  }
+
+  .not-found-content h2 {
+    font-size: 26px;
+  }
+
+  .not-found-content p {
+    font-size: 14px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+  }
+
+  .not-found-decoration {
+    font-size: 200px;
+  }
+}

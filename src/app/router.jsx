@@ -9,6 +9,7 @@ import Cart from "../pages/Cart";
 import Wishlist from "../pages/Wishlist";
 import Login from "../pages/Login";
 import Account from "../pages/Account";
+import NotFound from "../pages/NotFound";
 
 const router = createBrowserRouter([
   {
@@ -42,6 +43,10 @@ const router = createBrowserRouter([
       {
         path: "account",
         element: <Account />,
+      },
+      {
+        path: "*",
+        element: <NotFound />,
       },
     ],
   },
