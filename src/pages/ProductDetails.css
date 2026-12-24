@@ -1,4 +1,3 @@
-
 /* Product Details Page */
 
 .product-details-page {
@@ -277,7 +276,8 @@
 }
 
 .product-add-to-cart:hover {
-  background: var(--color-primary-container);
+  background: #ffffff;
+  color: #000000;
 }
 
 .product-add-to-cart:disabled {

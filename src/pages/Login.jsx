@@ -51,7 +51,7 @@ function Login() {
         }),
       );
 
-      navigate("/account");
+      navigate("/account", { replace: true });
     } catch (error) {
       setError(
         error.response?.data?.message || "Invalid username or password.",
